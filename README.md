@@ -55,7 +55,7 @@ PyCaret 3.3.2 no funciona con versiones más nuevas. Lo probamos en Linux (Ubunt
 **1. Bajar el repositorio y crear el entorno** (una sola vez, tarda unos minutos):
 
 ```bash
-git clone <url-del-repositorio> tp_sueldos
+git clone https://github.com/nachozzm/tp-sueldos-it.git tp_sueldos
 cd tp_sueldos
 conda create -n tp_sueldos python=3.11 -c conda-forge --override-channels -y
 conda activate tp_sueldos
