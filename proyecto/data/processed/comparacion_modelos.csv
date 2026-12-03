@@ -1,0 +1,5 @@
+modelo,MAE,MAPE,segundos,MAE en pesos,mejora vs línea base
+FLAML: xgboost,0.9249345882634479,34.2,309,"$925,000",26%
+PyCaret: LGBMRegressor tuneado,0.9429933512616263,31.7,54,"$943,000",25%
+PyCaret: LGBMRegressor sin tunear,0.9429933512616263,31.7,39,"$943,000",25%
+Línea base (mediana rol x seniority),1.2566189559655172,41.3,0,"$1,257,000",0%

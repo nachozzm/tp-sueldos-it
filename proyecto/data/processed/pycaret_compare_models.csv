@@ -1,0 +1,19 @@
+,Model,MAE,MSE,RMSE,R2,RMSLE,MAPE,TT (Sec)
+lightgbm,Light Gradient Boosting Machine,0.8885,1.7849,1.3343,0.5691,0.2613,0.2941,0.128
+rf,Random Forest Regressor,0.9165,1.9349,1.3891,0.533,0.2693,0.3016,0.858
+gbr,Gradient Boosting Regressor,0.9183,1.9407,1.3915,0.5309,0.2673,0.3031,0.414
+xgboost,Extreme Gradient Boosting,0.9268,1.9749,1.4031,0.5236,0.2724,0.304,0.48
+et,Extra Trees Regressor,0.9431,2.052,1.4309,0.503,0.2798,0.3142,1.034
+ridge,Ridge Regression,0.9556,2.0412,1.427,0.5067,0.2762,0.317,0.134
+lr,Linear Regression,0.9563,2.0422,1.4272,0.5065,0.2764,0.3173,0.436
+br,Bayesian Ridge,0.9623,2.0793,1.4404,0.4974,0.2775,0.3188,0.15
+huber,Huber Regressor,0.9736,2.0818,1.4413,0.4966,0.2813,0.327,0.202
+omp,Orthogonal Matching Pursuit,1.0625,2.4785,1.5725,0.4007,0.302,0.3529,0.122
+ada,AdaBoost Regressor,1.0723,2.6717,1.6312,0.3563,0.3064,0.3351,0.284
+knn,K Neighbors Regressor,1.1501,3.0678,1.7487,0.2604,0.3374,0.367,0.102
+dt,Decision Tree Regressor,1.2923,3.6436,1.907,0.1184,0.3828,0.4474,0.114
+par,Passive Aggressive Regressor,1.3091,4.1116,1.9509,0.0245,0.3583,0.4272,0.122
+en,Elastic Net,1.3784,4.2768,2.0647,-0.0305,0.4024,0.4701,0.134
+llar,Lasso Least Angle Regression,1.4098,4.4115,2.097,-0.0631,0.4117,0.4839,0.124
+lasso,Lasso Regression,1.4098,4.4115,2.097,-0.0631,0.4117,0.4839,0.132
+dummy,Dummy Regressor,1.4098,4.4115,2.097,-0.0631,0.4117,0.4839,0.088

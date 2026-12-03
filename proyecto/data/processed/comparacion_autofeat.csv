@@ -1,0 +1,5 @@
+conjunto,n_variables,MAE,MAPE,segundos
+Numéricas originales,8,1317249.9724982043,43.2,
+AutoFeat (desde numéricas),39,1256343.079717258,41.5,28.0
+Variables a mano,153,1000286.7060160124,34.0,
+Línea base (mediana rol x seniority),2,1256618.9559655173,41.3,

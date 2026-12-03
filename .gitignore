@@ -1,0 +1,16 @@
+# Notas y archivos personales (no van al repositorio)
+CONTEXTO_SESION.md
+conversacion/
+INSTRUCTIVO_CLAUDE.md
+INSTRUCTIVO_TP.md
+INSTRUCTIVO_TP.pdf
+
+# Se regeneran al correr los notebooks
+proyecto/mlruns/
+logs.log
+*.log
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+proyecto/informe/_informe_pdf.html
